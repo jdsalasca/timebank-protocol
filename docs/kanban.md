@@ -1,6 +1,6 @@
 # Kanban by Milestone
 
-Last updated: 2026-11-28T15:01:28.446Z
+Last updated: 2026-11-28T23:21:19.639Z
 
 Status labels used by this board:
 - `status:todo`
@@ -10,7 +10,7 @@ Status labels used by this board:
 
 ## Weekly Delivery Metrics
 
-- Window: last 7 days (since 2026-11-21T15:01:26.163Z)
+- Window: last 7 days (since 2026-11-21T23:21:17.306Z)
 - Throughput (issues closed): 0
 - Blockers currently open: 0
 - Rework signal (issues reopened): 0
