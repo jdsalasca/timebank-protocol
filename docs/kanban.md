@@ -1,6 +1,6 @@
 # Kanban by Milestone
 
-Last updated: 2026-12-07T06:14:14.878Z
+Last updated: 2026-12-08T01:15:10.515Z
 
 Status labels used by this board:
 - `status:todo`
@@ -10,7 +10,7 @@ Status labels used by this board:
 
 ## Weekly Delivery Metrics
 
-- Window: last 7 days (since 2026-11-30T06:14:12.190Z)
+- Window: last 7 days (since 2026-12-01T01:15:07.749Z)
 - Throughput (issues closed): 0
 - Blockers currently open: 0
 - Rework signal (issues reopened): 0
@@ -80,12 +80,14 @@ Status labels used by this board:
 
 ## No Milestone
 
-- TODO: 127
+- TODO: 129
 - IN_PROGRESS: 0
 - BLOCKED: 0
 - DONE: 0
 
 ### TODO
+- #140 Current Sprint Focus 2026-W50
+- #139 Agent Quality Review 2026-W50
 - #138 Current Sprint Focus 2026-W49
 - #137 Agent Quality Review 2026-W49
 - #136 Current Sprint Focus 2026-W48
